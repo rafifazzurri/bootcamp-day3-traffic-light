@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Traffic Light Simulator</title>
+    <style>
+      body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-color: #f4f4f4;
+        font-family: Arial, sans-serif;
+      }
+
+      .traffic-light {
+        background-color: #222;
+        padding: 20px;
+        border-radius: 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .light {
+        width: 65px;
+        height: 65px;
+        border-radius: 50%;
+        background-color: #444;
+      }
+
+      #switchBtn {
+        margin-top: 20px;
+        padding: 10px 20px;
+        font-size: 14px;
+        color: #fff;
+        background-color: #3b82f6;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+
+      #switchBtn:hover {
+        background-color: #2563eb;
+      }
+
+      #switchBtn:disabled {
+        background-color: #cbd5e1;
+        cursor: not-allowed;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="traffic-light">
+      <div id="red" class="light"></div>
+      <div id="yellow" class="light"></div>
+      <div id="green" class="light"></div>
+    </div>
+
+    <button id="switchBtn">Switch Traffic Light</button>
+
+    <script src="app.js"></script>
+  </body>
+</html>
